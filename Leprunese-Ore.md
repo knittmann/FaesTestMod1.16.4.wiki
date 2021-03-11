@@ -1,0 +1,1 @@
+A purple ore generated in the world.
